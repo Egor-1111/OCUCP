@@ -1,0 +1,18 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.sln.docstates
+
+# Сборка
+bin/
+obj/
+Debug/
+Release/
+
+# NuGet
+packages/
+
+# Системные файлы
+.DS_Store
+Thumbs.db
